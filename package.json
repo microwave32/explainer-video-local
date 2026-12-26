@@ -1,0 +1,14 @@
+{
+  "name": "explainer-video-local",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "playwright-core": "1.65.2",
+    "three": "0.170.0"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs"
+  }
+}
